@@ -7,6 +7,8 @@ Finalmente se construye un histórico de precios.
 
 La limitación por categoría se debe al elevado volumen de datos manejado en la web , que demoraría el tiempo de ejecución de modo importante.
 
+Ver las indicaciones a la ejecución detalladas en el README
+
 **Autores:**
 El proyecto ha sido llevado a cabo por Javier Fernández Martínez y Rosa M. Suárez López durante Noviembre del 2019.
 
